@@ -15,15 +15,20 @@
   pageRef = "posts"
   weight = 10
 
-[[main]]
-  name = "Newsletter"
-  pageRef = "newsletter"
-  weight = 20
+# [[main]]
+#   name = "Newsletter"
+#   pageRef = "newsletter"
+#   weight = 20
+
+# [[main]]
+#   name = "Ebooks"
+#   pageRef = "ebooks"
+#   weight = 30
 
 [[main]]
-  name = "Ebooks"
-  pageRef = "ebooks"
-  weight = 30
+  name = "Synthos Systems"
+  url = "https://synthossystems.com/"
+  weight = 50
 
 [[main]]
   name = "About"

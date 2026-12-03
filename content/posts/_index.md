@@ -1,4 +1,4 @@
 ---
 title: "Posts"
-description: "AI workflow systems, productivity strategies, and practitioner insights."
+description: "Machine monitoring, downtime, maintenance tracking and straight answers for shop owners."
 ---

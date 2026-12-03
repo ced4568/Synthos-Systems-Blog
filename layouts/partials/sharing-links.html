@@ -2,7 +2,7 @@
   FILE: layouts/partials/sharing-links.html
   PURPOSE: Newsletter CTA block that appears at the bottom of every blog post.
   CALLED BY: themes/blowfish/layouts/_default/single.html and simple.html
-             via {{ partial "sharing-links.html" . }}
+             via the partial function with "sharing-links.html"
   RENDERS: A bordered card with the newsletter name, tagline, and a Listmonk
            subscription form (email + name + list checkbox + submit button).
   TO EDIT THE FORM ACTION: change the action URL on the <form> tag.

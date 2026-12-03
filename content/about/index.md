@@ -6,26 +6,27 @@ showReadingTime: false
 showAuthor: false
 ---
 
-## Hey, I'm Chase.
+## I'm Chase.
 
-Platform & Infrastructure Engineer with a background in Industrial Systems, Data Platforms, and Cloud-Native Operations, specializing in observability, automation, Kubernetes, and industrial data systems.
+I started as a maintenance tech. Since then I've spent over 10 years on the hardware side of industry: robots, PLCs, and high-value equipment that has to work the day it's installed. Before factories, I ran my own electronics repair shop doing board-level microsoldering. I still like fixing things more than selling them.
 
-I created Synthos Systems to document and share the AI engineering workflows, systems, and tools I use to run a growing consulting business alongside a full-time engineering career.
+Synthos Systems is my company, based in Oxford, Mississippi. I help small and mid-size shops see what their machines are actually doing.
 
-**What I actually do:**
-- Design and deploy cloud-native infrastructure (Kubernetes, DevOps, observability pipelines)
-- Build AI workflow systems that replace repetitive, high-friction work
-- Help entrepreneurs and solopreneurs use AI like a system, not a search engine
-- Document what works (and what doesn't) in real time
+**What I do:**
+- Machine monitoring on the equipment you already own, through MTConnect, OPC-UA or a simple sensor on older iron
+- Maintenance tracking your techs can use from their phone: work orders, PM schedules and parts history
+- Floor dashboards, text alerts when a key machine goes down, and a plain-English weekly report
 
-**The honest version:**
-I'm not a guru. I'm a practitioner. Everything I share here is something I've actually built and tested: n8n automations, a Kubernetes cluster, or an AI prompt library. No hype. No "10x your productivity in 5 minutes." Just systems that compound over time.
+**How I work:**
+Synthos is small on purpose. You deal with me directly, and I don't disappear after install. Data collection is read-only and runs on its own network. Your data stays yours.
+
+**What this blog is for:**
+Straight answers to the questions shop owners ask me. What monitoring can and can't tell you, what it takes to connect an older machine, and what to do with the numbers once you have them.
 
 ---
 
-**Want to work together?**
+**Want to talk about your shop?**
 
-- [The System Brief](/newsletter): my free weekly newsletter on AI workflows
-- [AI Prompt Pack](/ebooks): 50+ prompts organized by business function
-- [Get in touch](mailto:chasedumphord@gmail.com)
-- [chasedumphord.com](https://chasedumphord.com)
+- [See how the 2-week pilot works](https://synthossystems.com/#pilot)
+- [Book a shop walkthrough](mailto:info@synthossystems.com): 30 minutes, in person or on a call
+- 662-205-6101, answered by me
