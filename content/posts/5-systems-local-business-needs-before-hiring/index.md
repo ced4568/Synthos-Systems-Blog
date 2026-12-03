@@ -1,7 +1,7 @@
 ---
 title: "The 5 Systems Every Local Business Needs Before They Hire Anyone"
 date: 2026-06-01
-draft: false
+draft: true
 description: "Discover the 5 systems for small business growth every local business needs before hiring anyone. Book a Free Ops Audit to find your gaps."
 tags: ["systems", "small business", "operations", "local business", "growth"]
 categories: ["Business Systems"]
