@@ -1,7 +1,7 @@
 ---
 title: "What Is an AI Workflow and Why Every Entrepreneur Needs One in 2026"
 date: 2026-06-01
-draft: false
+draft: true
 description: "Most entrepreneurs use AI randomly and wonder why results are inconsistent. Here's what an AI workflow actually is, and three you can steal today."
 tags: ["AI", "productivity", "workflows", "entrepreneurs"]
 categories: ["AI Workflows"]
