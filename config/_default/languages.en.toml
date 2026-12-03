@@ -11,15 +11,15 @@ title = "Synthos Systems"
   dateFormat = "2 January 2006"
   # logo = "img/logo.png"
   # secondaryLogo = "img/secondary-logo.png"
-  description = "AI workflow systems for entrepreneurs and solopreneurs. No fluff — just systems that work."
+  description = "Plain talk on machine monitoring, downtime and maintenance for small and mid-size shops."
   # copyright = "Copy, _right?_ :thinking_face:"
 
 [params.author]
   name = "Chase Dumphord"
   email = "chasedumphord@gmail.com"
   # image = "img/author.jpg"
-  headline = "Platform & Infrastructure Engineer | AI Workflow Systems"
-  bio = "Platform & Infrastructure Engineer with a background in Industrial Systems, Data Platforms, and Cloud-Native Operations. I build AI workflow systems that help entrepreneurs and solopreneurs do more with less. No fluff — just systems that work."
+  headline = "Founder, Synthos Systems | Machine Monitoring and Maintenance Tracking"
+  bio = "I started as a maintenance tech and have spent over 10 years on the hardware side of industry: robots, PLCs and equipment that has to work the day it is installed. I write about what your machines are actually doing and how to find out."
   links = [
     { email = "mailto:chasedumphord@gmail.com" },
     { github = "https://github.com/ced4568" },

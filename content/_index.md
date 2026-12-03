@@ -1,8 +1,8 @@
 ---
 title: "Synthos Systems"
-description: "AI workflow systems for entrepreneurs and solopreneurs."
+description: "Plain talk on machine monitoring, downtime and maintenance for small and mid-size shops."
 ---
 
-Welcome to Synthos Systems, where I share the AI workflow systems, prompts, and strategies I use to run a growing AI consulting business alongside a full-time engineering career.
+Notes from the shop floor on machine monitoring, downtime and maintenance tracking for small and mid-size manufacturers.
 
-No fluff. Just systems that work.
+Written by someone who has turned the wrenches. No buzzwords, no sales deck.
