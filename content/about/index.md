@@ -29,4 +29,4 @@ Straight answers to the questions shop owners ask me. What monitoring can and ca
 
 - [See how the 2-week pilot works](https://synthossystems.com/#pilot)
 - [Book a shop walkthrough](mailto:info@synthossystems.com): 30 minutes, in person or on a call
-- 662-205-6101, answered by me
+- 662-202-7154, answered by me
