@@ -77,4 +77,4 @@ That is exactly what the Synthos 2-week pilot is. One fixed price, and you keep 
 
 **[See how the pilot works →](https://synthossystems.com/#pilot)**
 
-Or call me at 662-205-6101 and I'll tell you honestly whether monitoring is worth it for your shop.
+Or call me at 662-202-7154 and I'll tell you honestly whether monitoring is worth it for your shop.
