@@ -43,9 +43,9 @@ This is the part I'd push back on if I were you. Most monitoring gets sold as a 
 
 I don't think that's fair to a small shop, so I don't sell it that way.
 
-The Synthos pilot connects three to five of your machines and runs for two weeks on real production. It's a fixed price, from $1,500. At the end we sit down and go through what the data shows. You keep the report whether you continue or not.
+The Synthos pilot connects three to five of your machines and runs for two weeks on real production. It's a fixed price, $2,500 to $3,500. At the end we sit down and go through what the data shows. You keep the report whether you continue or not.
 
-If you do continue, it's from $75 per machine per month including support, with no long-term contract.
+If you do continue, it's $150 to $200 per machine per month including support, with a $750 monthly minimum per site and no long-term contract.
 
 ## What I'll tell you on the walkthrough
 
