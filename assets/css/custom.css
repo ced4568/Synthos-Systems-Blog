@@ -1,101 +1,34 @@
 /*
- * FILE: assets/css/custom.css
- * PURPOSE: Overrides and enhancements layered on top of the Blowfish theme.
- *          Hugo/Blowfish automatically loads this file — no import needed.
- * THEME BASE: azure color scheme, dark mode locked (set in config/_default/params.toml)
- * COLOR USED: #38bdf8 / rgba(56, 189, 248, ...) — sky-blue accent matching the azure scheme
- *
- * SECTIONS:
- *   1. Background pattern
- *   2. Heading glow
- *   3. Link hover glow
- *   4. Article card borders
- *   5. Scrollbar styling
- *   6. Inline code styling
- *   7. Horizontal rule styling
- *   8. Header shadow
+ * Overrides on top of Blowfish so the blog matches synthossystems.com.
+ * Colours come from assets/css/schemes/synthos.css. Fonts load in layouts/partials/extend-head.html.
  */
 
-
-/* ── SECTION 1: Subtle dot-grid background ─────────────────────────────────
-   Adds a faint repeating dot pattern to the page body for a tech/blueprint feel.
-   Opacity is very low (0.08) so it doesn't overpower content. */
-body {
-  background-image: radial-gradient(rgba(56, 189, 248, 0.08) 1px, transparent 1px);
-  background-size: 28px 28px;
+:root {
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
 }
+html, body { font-family: var(--font-sans); }
+code, pre, kbd, time { font-family: var(--font-mono); }
 
+h1, h2, h3 { letter-spacing: -0.01em; }
 
-/* ── SECTION 2: Glowing blue headings ──────────────────────────────────────
-   Adds a soft blue text-shadow to h1/h2/h3 to give headings a neon-lit look. */
-h1, h2, h3 {
-  text-shadow: 0 0 18px rgba(56, 189, 248, 0.35);
+/* Charcoal bands for header and footer, edge to edge like the main site */
+.main-menu,
+#site-footer {
+  background: #16181B;
+  box-shadow: 0 0 0 100vmax #16181B;
+  clip-path: inset(0 -100vmax);
+  color: #C9C7C0;
 }
+.main-menu { padding-top: 0.9rem; padding-bottom: 0.9rem; margin-bottom: 1.5rem; }
+#site-footer { margin-top: 3rem; }
+.main-menu a, .main-menu button, .main-menu span,
+#site-footer a, #site-footer p, #site-footer span { color: #C9C7C0 !important; }
+.main-menu a:hover, .main-menu button:hover,
+#site-footer a:hover { color: #E8A317 !important; }
+.main-menu > div:first-child a, .main-menu nav > a:first-child { color: #F3F2EE !important; font-weight: 600; }
 
-
-/* ── SECTION 3: Neon-blue link glow on hover ───────────────────────────────
-   When a user hovers any link, a blue glow appears around the text. */
-a:hover {
-  text-shadow: 0 0 8px rgba(56, 189, 248, 0.6);
-}
-
-
-/* ── SECTION 4: Glowing top border on article cards ────────────────────────
-   Each post card gets a thin blue top border and a faint blue box shadow
-   to make cards feel like illuminated panels. */
-article,
-.card {
-  border-top: 2px solid rgba(56, 189, 248, 0.25);
-  box-shadow: 0 0 20px rgba(56, 189, 248, 0.06);
-}
-
-
-/* ── SECTION 5: Glowing blue scrollbar ─────────────────────────────────────
-   Replaces the default browser scrollbar with a slim, blue-tinted one.
-   Note: only works in Chromium-based browsers (Chrome, Edge, Brave). */
-::-webkit-scrollbar {
-  width: 6px;
-}
-::-webkit-scrollbar-track {
-  background: transparent;
-}
-::-webkit-scrollbar-thumb {
-  background: rgba(56, 189, 248, 0.4);
-  border-radius: 3px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: rgba(56, 189, 248, 0.7);
-}
-
-
-/* ── SECTION 6: Terminal-style inline code ──────────────────────────────────
-   Inline <code> blocks get a monospace font stack, blue text color, and a
-   faint blue background — giving them a terminal/code-editor appearance.
-   !important overrides Blowfish theme defaults. */
-code {
-  font-family: 'JetBrains Mono', 'Fira Code', 'Courier New', monospace;
-  border: 1px solid rgba(56, 189, 248, 0.2);
-  background: rgba(56, 189, 248, 0.05) !important;
-  color: #38bdf8 !important;
-  padding: 0.1em 0.4em;
-  border-radius: 4px;
-}
-
-
-/* ── SECTION 7: Glowing horizontal rules ───────────────────────────────────
-   Replaces plain <hr> lines with a gradient that fades from transparent
-   to blue and back, creating a glowing divider effect. */
-hr {
-  border: none;
-  height: 1px;
-  background: linear-gradient(to right, transparent, rgba(56, 189, 248, 0.5), transparent);
-  margin: 2rem 0;
-}
-
-
-/* ── SECTION 8: Subtle glow on nav header ──────────────────────────────────
-   Adds a faint blue downward shadow under the site header/nav bar to
-   separate it from the page content without a hard border. */
-header {
-  box-shadow: 0 1px 20px rgba(56, 189, 248, 0.1);
-}
+/* Square corners, flat cards */
+.rounded, .rounded-md, .rounded-lg, .rounded-xl, .rounded-2xl { border-radius: 0 !important; }
+.article-link--card { background: #FFFFFF; border-color: #DAD8D1 !important; box-shadow: none !important; }
+.dark .article-link--card { background: #202328; border-color: #34383E !important; }
